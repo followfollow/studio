@@ -5,7 +5,7 @@ import Header from '@/components/Header';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'PlatePilot',
+  title: 'Chip Run',
   description: 'Your culinary journey starts here.',
 };
 

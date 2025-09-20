@@ -8,7 +8,7 @@ const Header = () => {
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <span className="font-headline text-2xl font-bold">
-              PlatePilot
+              Chip Run
             </span>
           </Link>
         </div>
