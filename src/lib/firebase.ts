@@ -3,12 +3,12 @@ import { initializeApp, getApps, getApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "mockAPIKey",
-  authDomain: "chip-run-432815.firebaseapp.com",
-  projectId: "chip-run-432815",
-  storageBucket: "chip-run-432815.appspot.com",
-  messagingSenderId: "1009949826330",
-  appId: "1:1009949826330:web:12a34b567c890d12e3456f",
+  apiKey: "YOUR_API_KEY", // Replace with your actual Web API Key
+  authDomain: "studio-9307328359-5ab2f.firebaseapp.com",
+  projectId: "studio-9307328359-5ab2f",
+  storageBucket: "studio-9307328359-5ab2f.appspot.com",
+  messagingSenderId: "7528623509",
+  appId: "1:7528623509:web:GENERATED_APP_ID", // This may need to be generated in your Firebase console
 };
 
 // Initialize Firebase
