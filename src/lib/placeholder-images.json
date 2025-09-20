@@ -1,3 +1,89 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant spread of delicious food on a table.",
+      "imageUrl": "https://picsum.photos/seed/platepilot-hero/1920/1080",
+      "imageHint": "food spread"
+    },
+    {
+      "id": "burger-1",
+      "description": "Classic Cheeseburger",
+      "imageUrl": "https://picsum.photos/seed/burger1/600/400",
+      "imageHint": "classic cheeseburger"
+    },
+    {
+      "id": "burger-2",
+      "description": "Bacon Avocado Burger",
+      "imageUrl": "https://picsum.photos/seed/burger2/600/400",
+      "imageHint": "bacon burger"
+    },
+    {
+      "id": "burger-3",
+      "description": "Mushroom Swiss Burger",
+      "imageUrl": "https://picsum.photos/seed/burger3/600/400",
+      "imageHint": "mushroom burger"
+    },
+    {
+      "id": "pizza-1",
+      "description": "Margherita Pizza",
+      "imageUrl": "https://picsum.photos/seed/pizza1/600/400",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "pizza-2",
+      "description": "Pepperoni Pizza",
+      "imageUrl": "https://picsum.photos/seed/pizza2/600/400",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "pizza-3",
+      "description": "BBQ Chicken Pizza",
+      "imageUrl": "https://picsum.photos/seed/pizza3/600/400",
+      "imageHint": "bbq chicken pizza"
+    },
+    {
+      "id": "pizza-4",
+      "description": "Veggie Supreme Pizza",
+      "imageUrl": "https://picsum.photos/seed/pizza4/600/400",
+      "imageHint": "veggie pizza"
+    },
+    {
+      "id": "drink-1",
+      "description": "Cola",
+      "imageUrl": "https://picsum.photos/seed/drink1/600/400",
+      "imageHint": "cola glass"
+    },
+    {
+      "id": "drink-2",
+      "description": "Lemonade",
+      "imageUrl": "https://picsum.photos/seed/drink2/600/400",
+      "imageHint": "fresh lemonade"
+    },
+    {
+      "id": "drink-3",
+      "description": "Iced Tea",
+      "imageUrl": "https://picsum.photos/seed/drink3/600/400",
+      "imageHint": "iced tea"
+    },
+    {
+      "id": "dessert-1",
+      "description": "Chocolate Lava Cake",
+      "imageUrl": "https://picsum.photos/seed/dessert1/600/400",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "dessert-2",
+      "description": "New York Cheesecake",
+      "imageUrl": "https://picsum.photos/seed/dessert2/600/400",
+      "imageHint": "cheesecake slice"
+    },
+    {
+      "id": "dessert-3",
+      "description": "Apple Pie",
+      "imageUrl": "https://picsum.photos/seed/dessert3/600/400",
+      "imageHint": "apple pie"
+    }
+  ]
 }
